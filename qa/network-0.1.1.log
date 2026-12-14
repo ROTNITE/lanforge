@@ -1,0 +1,111 @@
+
+> lanforge@0.1.1 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: catalog and six real game entries; host-only import and persistent catalog
+ok 1 - catalog and six real game entries; host-only import and persistent catalog
+  ---
+  duration_ms: 119.71925
+  type: 'test'
+  ...
+# Subtest: two authenticated SSE clients, invitation, chat channels, permissions and host transfer
+ok 2 - two authenticated SSE clients, invitation, chat channels, permissions and host transfer
+  ---
+  duration_ms: 168.286151
+  type: 'test'
+  ...
+# Subtest: RIFT: common enemies, independent movement/ammo, stale input and room ownership
+ok 3 - RIFT: common enemies, independent movement/ammo, stale input and room ownership
+  ---
+  duration_ms: 711.672735
+  type: 'test'
+  ...
+# Subtest: CUBIC: shared scramble, independent boards, rejected early move, server verifies solved
+ok 4 - CUBIC: shared scramble, independent boards, rejected early move, server verifies solved
+  ---
+  duration_ms: 2723.891137
+  type: 'test'
+  ...
+# Subtest: STRATAWILD: one seed and map, avatars, shared tile, competing action, shared pickup and resync
+ok 5 - STRATAWILD: one seed and map, avatars, shared tile, competing action, shared pickup and resync
+  ---
+  duration_ms: 694.093076
+  type: 'test'
+  ...
+# Subtest: Heroes III: original rule engine, seats, revision, valid end-turn and rejection of other player
+ok 6 - Heroes III: original rule engine, seats, revision, valid end-turn and rejection of other player
+  ---
+  duration_ms: 113.179799
+  type: 'test'
+  ...
+# Subtest: EVENT HORIZON: only leader controls shared clock; advancing and paused clock
+ok 7 - EVENT HORIZON: only leader controls shared clock; advancing and paused clock
+  ---
+  duration_ms: 1684.438481
+  type: 'test'
+  ...
+# Subtest: CODEX GLASS: shared effort and material; guest cannot overwrite
+ok 8 - CODEX GLASS: shared effort and material; guest cannot overwrite
+  ---
+  duration_ms: 85.302791
+  type: 'test'
+  ...
+# Subtest: STRATAWILD chest lease and simultaneous pickup cannot duplicate a server drop
+ok 9 - STRATAWILD chest lease and simultaneous pickup cannot duplicate a server drop
+  ---
+  duration_ms: 34.697493
+  type: 'test'
+  ...
+# RIFT transport: 59.3 ticks/s, 30.1 snapshots/s, dropped 0.0 ms
+# Subtest: RIFT high-rate transport: monotonic 60 Hz simulation, 30 Hz snapshots, input acknowledgements and deduplicated edges
+ok 10 - RIFT high-rate transport: monotonic 60 Hz simulation, 30 Hz snapshots, input acknowledgements and deduplicated edges
+  ---
+  duration_ms: 1316.96625
+  type: 'test'
+  ...
+# Subtest: prediction and host share motion/weapon timing across sprint, dash, reload, switch and bounds
+ok 11 - prediction and host share motion/weapon timing across sprint, dash, reload, switch and bounds
+  ---
+  duration_ms: 16.460287
+  type: 'test'
+  ...
+# Subtest: local motion and muzzle feedback are immediate, with authoritative health untouched
+ok 12 - local motion and muzzle feedback are immediate, with authoritative health untouched
+  ---
+  duration_ms: 0.454491
+  type: 'test'
+  ...
+# Subtest: reconciliation preserves visible position while correcting a modest divergence
+ok 13 - reconciliation preserves visible position while correcting a modest divergence
+  ---
+  duration_ms: 0.501981
+  type: 'test'
+  ...
+# Subtest: late snapshot is discarded; remote snapshots use fractional interpolation and stable ids
+ok 14 - late snapshot is discarded; remote snapshots use fractional interpolation and stable ids
+  ---
+  duration_ms: 1.230097
+  type: 'test'
+  ...
+# Subtest: remote directions take the short arc across the angle wrap
+ok 15 - remote directions take the short arc across the angle wrap
+  ---
+  duration_ms: 0.186906
+  type: 'test'
+  ...
+# Subtest: entity ids are unique and host events identify the firing player
+ok 16 - entity ids are unique and host events identify the firing player
+  ---
+  duration_ms: 0.50112
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 7727.990777

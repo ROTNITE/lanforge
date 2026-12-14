@@ -1,0 +1,68 @@
+
+> lanforge@0.1.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: catalog and six real game entries; host-only import and persistent catalog
+ok 1 - catalog and six real game entries; host-only import and persistent catalog
+  ---
+  duration_ms: 178.075891
+  type: 'test'
+  ...
+# Subtest: two authenticated SSE clients, invitation, chat channels, permissions and host transfer
+ok 2 - two authenticated SSE clients, invitation, chat channels, permissions and host transfer
+  ---
+  duration_ms: 154.324892
+  type: 'test'
+  ...
+# Subtest: RIFT: common enemies, independent movement/ammo, stale input and room ownership
+ok 3 - RIFT: common enemies, independent movement/ammo, stale input and room ownership
+  ---
+  duration_ms: 719.791712
+  type: 'test'
+  ...
+# Subtest: CUBIC: shared scramble, independent boards, rejected early move, server verifies solved
+ok 4 - CUBIC: shared scramble, independent boards, rejected early move, server verifies solved
+  ---
+  duration_ms: 2677.990834
+  type: 'test'
+  ...
+# Subtest: STRATAWILD: one seed and map, avatars, shared tile, competing action, shared pickup and resync
+ok 5 - STRATAWILD: one seed and map, avatars, shared tile, competing action, shared pickup and resync
+  ---
+  duration_ms: 688.186221
+  type: 'test'
+  ...
+# Subtest: Heroes III: original rule engine, seats, revision, valid end-turn and rejection of other player
+ok 6 - Heroes III: original rule engine, seats, revision, valid end-turn and rejection of other player
+  ---
+  duration_ms: 126.953256
+  type: 'test'
+  ...
+# Subtest: EVENT HORIZON: only leader controls shared clock; advancing and paused clock
+ok 7 - EVENT HORIZON: only leader controls shared clock; advancing and paused clock
+  ---
+  duration_ms: 1692.522029
+  type: 'test'
+  ...
+# Subtest: CODEX GLASS: shared effort and material; guest cannot overwrite
+ok 8 - CODEX GLASS: shared effort and material; guest cannot overwrite
+  ---
+  duration_ms: 91.673178
+  type: 'test'
+  ...
+# Subtest: STRATAWILD chest lease and simultaneous pickup cannot duplicate a server drop
+ok 9 - STRATAWILD chest lease and simultaneous pickup cannot duplicate a server drop
+  ---
+  duration_ms: 58.363888
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 6502.078678

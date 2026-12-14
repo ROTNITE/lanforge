@@ -1,0 +1,1 @@
+{"baseline": true, "renderer": "Canvas3D", "firstMotionMs": 237.5, "firstAmmoDecreaseMs": 237.5, "frameCountDuringMotion": 76, "stationaryFramesSteady": 45, "steadyFrames": 59, "medianFrameMs": 16.7, "distance": 7.04, "afterReleaseDistance": 1.067, "diagnostics": null, "errors": []}

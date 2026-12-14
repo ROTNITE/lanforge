@@ -1,0 +1,19 @@
+PASS Two platform profiles receive real host presence
+PASS Library search
+Starting STRATAWILD
+PASS STRATAWILD adapters load shared world
+Starting CODEX
+PASS Codex Glass adapters enter studio
+Starting HORIZON
+PASS Event Horizon adapters enter synchronized scene
+PASS 390x844 library layout without horizontal overflow
+PASS Mobile room layout
+UI CHECKS: 7 PAGE ERRORS: []
+
+LANFORGE - local host
+  http://localhost:4186
+  http://172.26.39.247:4186
+Owner key: [redacted]
+Keep this window open. No external server.
+
+

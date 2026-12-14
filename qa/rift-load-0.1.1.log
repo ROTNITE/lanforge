@@ -1,0 +1,15 @@
+{
+  "clients": 8,
+  "targetEnemies": 40,
+  "seconds": 6,
+  "ticksPerSecond": 60,
+  "snapshotsPerSecondMin": 30,
+  "snapshotsPerSecondMax": 30,
+  "totalSSE_Mbps": 32.76,
+  "meanPayloadKB": 16.66,
+  "inputRequests": 1440,
+  "inputRTT_P95_ms": 7.4,
+  "eventLoopP95_ms": 12.1,
+  "droppedSimulationMs": 0,
+  "errors": []
+}

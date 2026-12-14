@@ -1,0 +1,249 @@
+
+> rift-last-stand@2.0.1 test
+> node --test tests/*.test.js
+
+TAP version 13
+# BOT {"wave":5,"kills":102,"score":24071,"mode":"dead","maxEnemies":16,"elapsed":80.51666666666338}
+# Subtest: seeded initial wave deterministic and correct count
+ok 1 - seeded initial wave deterministic and correct count
+  ---
+  duration_ms: 3.099747
+  type: 'test'
+  ...
+# Subtest: real spawning on perimeter
+ok 2 - real spawning on perimeter
+  ---
+  duration_ms: 1.654163
+  type: 'test'
+  ...
+# Subtest: movement and radial boundary
+ok 3 - movement and radial boundary
+  ---
+  duration_ms: 3.139906
+  type: 'test'
+  ...
+# Subtest: rifle hits and consumes ammunition
+ok 4 - rifle hits and consumes ammunition
+  ---
+  duration_ms: 0.662137
+  type: 'test'
+  ...
+# Subtest: shotgun hits at close range
+ok 5 - shotgun hits at close range
+  ---
+  duration_ms: 0.385258
+  type: 'test'
+  ...
+# Subtest: rail pierces multiple targets
+ok 6 - rail pierces multiple targets
+  ---
+  duration_ms: 0.181938
+  type: 'test'
+  ...
+# Subtest: miss and cooldown
+ok 7 - miss and cooldown
+  ---
+  duration_ms: 0.255438
+  type: 'test'
+  ...
+# Subtest: automatic reload restores magazine
+ok 8 - automatic reload restores magazine
+  ---
+  duration_ms: 0.350578
+  type: 'test'
+  ...
+# Subtest: dash travels and is invulnerable during initial impulse
+ok 9 - dash travels and is invulnerable during initial impulse
+  ---
+  duration_ms: 0.525496
+  type: 'test'
+  ...
+# Subtest: pulse damages group and clears nearby projectiles
+ok 10 - pulse damages group and clears nearby projectiles
+  ---
+  duration_ms: 0.500148
+  type: 'test'
+  ...
+# Subtest: melee targets cone and rejects distant target
+ok 11 - melee targets cone and rejects distant target
+  ---
+  duration_ms: 0.381132
+  type: 'test'
+  ...
+# Subtest: shield absorbs and recovers after delay
+ok 12 - shield absorbs and recovers after delay
+  ---
+  duration_ms: 1.066375
+  type: 'test'
+  ...
+# Subtest: enemy damage, game over and restart
+ok 13 - enemy damage, game over and restart
+  ---
+  duration_ms: 0.303648
+  type: 'test'
+  ...
+# Subtest: ranged enemy emits projectile and collision applies damage
+ok 14 - ranged enemy emits projectile and collision applies damage
+  ---
+  duration_ms: 0.576561
+  type: 'test'
+  ...
+# Subtest: wave clears, upgrade chooses, next wave advances
+ok 15 - wave clears, upgrade chooses, next wave advances
+  ---
+  duration_ms: 0.367021
+  type: 'test'
+  ...
+# Subtest: boss every fifth wave and scaled health
+ok 16 - boss every fifth wave and scaled health
+  ---
+  duration_ms: 0.113127
+  type: 'test'
+  ...
+# Subtest: bounded deterministic stress run with bot through waves
+ok 17 - bounded deterministic stress run with bot through waves
+  ---
+  duration_ms: 64.23828
+  type: 'test'
+  ...
+# Subtest: difficulty scales health, damage, speed and wave count in increasing order
+ok 18 - difficulty scales health, damage, speed and wave count in increasing order
+  ---
+  duration_ms: 2.384331
+  type: 'test'
+  ...
+# Subtest: invalid mission config falls back to normal survival
+ok 19 - invalid mission config falls back to normal survival
+  ---
+  duration_ms: 0.584833
+  type: 'test'
+  ...
+# Subtest: FPS pitch matters: looking over a low target misses; looking down hits
+ok 20 - FPS pitch matters: looking over a low target misses; looking down hits
+  ---
+  duration_ms: 1.596647
+  type: 'test'
+  ...
+# Subtest: all five weapons have real magazine and selection logic
+ok 21 - all five weapons have real magazine and selection logic
+  ---
+  duration_ms: 0.622509
+  type: 'test'
+  ...
+# Subtest: ARC chains to nearby targets off the direct line
+ok 22 - ARC chains to nearby targets off the direct line
+  ---
+  duration_ms: 0.25034
+  type: 'test'
+  ...
+# Subtest: VORTEX splash damages multiple nearby enemies
+ok 23 - VORTEX splash damages multiple nearby enemies
+  ---
+  duration_ms: 0.321786
+  type: 'test'
+  ...
+# Subtest: grenade uses a charge, waits then explodes
+ok 24 - grenade uses a charge, waits then explodes
+  ---
+  duration_ms: 1.687151
+  type: 'test'
+  ...
+# Subtest: turret consumes charge, independently acquires targets, expires
+ok 25 - turret consumes charge, independently acquires targets, expires
+  ---
+  duration_ms: 4.501476
+  type: 'test'
+  ...
+# Subtest: sprint consumes stamina and exhaustion prevents constant sprint
+ok 26 - sprint consumes stamina and exhaustion prevents constant sprint
+  ---
+  duration_ms: 1.842009
+  type: 'test'
+  ...
+# Subtest: guardian frontal armor reduces damage
+ok 27 - guardian frontal armor reduces damage
+  ---
+  duration_ms: 0.411477
+  type: 'test'
+  ...
+# Subtest: medic heals allies periodically but not itself
+ok 28 - medic heals allies periodically but not itself
+  ---
+  duration_ms: 0.695567
+  type: 'test'
+  ...
+# Subtest: bomber death schedules a delayed hostile blast
+ok 29 - bomber death schedules a delayed hostile blast
+  ---
+  duration_ms: 0.387943
+  type: 'test'
+  ...
+# Subtest: pickups are consumed on contact and replenish resources
+ok 30 - pickups are consumed on contact and replenish resources
+  ---
+  duration_ms: 0.224672
+  type: 'test'
+  ...
+# Subtest: shop purchases only at intermission with valid currency and effect
+ok 31 - shop purchases only at intermission with valid currency and effect
+  ---
+  duration_ms: 0.215308
+  type: 'test'
+  ...
+# Subtest: siege attacks reactor and reactor loss ends run
+ok 32 - siege attacks reactor and reactor loss ends run
+  ---
+  duration_ms: 0.192014
+  type: 'test'
+  ...
+# Subtest: siege wins when eighth wave is fully cleared
+ok 33 - siege wins when eighth wave is fully cleared
+  ---
+  duration_ms: 0.105877
+  type: 'test'
+  ...
+# Subtest: blitz wins at 180 simulation seconds and freezes afterwards
+ok 34 - blitz wins at 180 simulation seconds and freezes afterwards
+  ---
+  duration_ms: 0.082482
+  type: 'test'
+  ...
+# Subtest: boss phase escalation summons reinforcements with accurate wave accounting
+ok 35 - boss phase escalation summons reinforcements with accurate wave accounting
+  ---
+  duration_ms: 0.185264
+  type: 'test'
+  ...
+# Subtest: overload hazards damage on active phase but not warning phase
+ok 36 - overload hazards damage on active phase but not warning phase
+  ---
+  duration_ms: 0.535811
+  type: 'test'
+  ...
+# Subtest: contract reward uses actual performance and is awarded once
+ok 37 - contract reward uses actual performance and is awarded once
+  ---
+  duration_ms: 0.137843
+  type: 'test'
+  ...
+# Subtest: all eleven upgrade types can be selected and advance wave
+ok 38 - all eleven upgrade types can be selected and advance wave
+  ---
+  duration_ms: 0.507449
+  type: 'test'
+  ...
+# Subtest: high-wave stress all modes and levels: no invalid entities or unbounded resources
+ok 39 - high-wave stress all modes and levels: no invalid entities or unbounded resources
+  ---
+  duration_ms: 220.435946
+  type: 'test'
+  ...
+1..39
+# tests 39
+# suites 0
+# pass 39
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 307.599958

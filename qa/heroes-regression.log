@@ -1,0 +1,182 @@
+
+> heroes-iii-classic-reborn@0.1.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: seed deterministic, map connected across several seeds and sizes
+ok 1 - seed deterministic, map connected across several seeds and sizes
+  ---
+  duration_ms: 72.315186
+  type: 'test'
+  ...
+# Subtest: all 42 creature records valid
+ok 2 - all 42 creature records valid
+  ---
+  duration_ms: 0.43272
+  type: 'test'
+  ...
+# Subtest: damage difference and cap
+ok 3 - damage difference and cap
+  ---
+  duration_ms: 0.203616
+  type: 'test'
+  ...
+# Subtest: rejected transaction leaves state unchanged
+ok 4 - rejected transaction leaves state unchanged
+  ---
+  duration_ms: 11.501387
+  type: 'test'
+  ...
+# Subtest: construction costs, dependencies and daily restriction
+ok 5 - construction costs, dependencies and daily restriction
+  ---
+  duration_ms: 6.371524
+  type: 'test'
+  ...
+# Subtest: recruit pool, resources and actual army
+ok 6 - recruit pool, resources and actual army
+  ---
+  duration_ms: 3.741047
+  type: 'test'
+  ...
+# Subtest: daily income and weekly growth exactly once
+ok 7 - daily income and weekly growth exactly once
+  ---
+  duration_ms: 22.518179
+  type: 'test'
+  ...
+# Subtest: path movement consumes points and claims mine
+ok 8 - path movement consumes points and claims mine
+  ---
+  duration_ms: 2.871626
+  type: 'test'
+  ...
+# Subtest: fog of war, no movement through hidden or blocked cells
+ok 9 - fog of war, no movement through hidden or blocked cells
+  ---
+  duration_ms: 3.484889
+  type: 'test'
+  ...
+# Subtest: split merge and invariants
+ok 10 - split merge and invariants
+  ---
+  duration_ms: 3.234383
+  type: 'test'
+  ...
+# Subtest: artifact equip/unequip applies to state without duplicates
+ok 11 - artifact equip/unequip applies to state without duplicates
+  ---
+  duration_ms: 5.11453
+  type: 'test'
+  ...
+# Subtest: save round trip, corruption detection and replay
+ok 12 - save round trip, corruption detection and replay
+  ---
+  duration_ms: 14.12741
+  type: 'test'
+  ...
+# Subtest: hex topology and movement
+ok 13 - hex topology and movement
+  ---
+  duration_ms: 16.644065
+  type: 'test'
+  ...
+# Subtest: ranged attack updates HP, quantity and ammo
+ok 14 - ranged attack updates HP, quantity and ammo
+  ---
+  duration_ms: 1.36335
+  type: 'test'
+  ...
+# Subtest: retaliation happens only once and stack HP preserved
+ok 15 - retaliation happens only once and stack HP preserved
+  ---
+  duration_ms: 1.442232
+  type: 'test'
+  ...
+# Subtest: wait phase and defend
+ok 16 - wait phase and defend
+  ---
+  duration_ms: 1.512458
+  type: 'test'
+  ...
+# Subtest: spells consume mana, cannot cast twice in round, invalid side rejected
+ok 17 - spells consume mana, cannot cast twice in round, invalid side rejected
+  ---
+  duration_ms: 1.780377
+  type: 'test'
+  ...
+# Subtest: tactical AI terminates deterministic combat
+ok 18 - tactical AI terminates deterministic combat
+  ---
+  duration_ms: 2152.18722
+  type: 'test'
+  ...
+# Subtest: battle integration: neutral guard rewards once and experience
+ok 19 - battle integration: neutral guard rewards once and experience
+  ---
+  duration_ms: 242.381232
+  type: 'test'
+  ...
+# Subtest: Hot Seat handover, no daily income until all players end
+ok 20 - Hot Seat handover, no daily income until all players end
+  ---
+  duration_ms: 3.381104
+  type: 'test'
+  ...
+# Subtest: map player can transfer garrison and recruit new units
+ok 21 - map player can transfer garrison and recruit new units
+  ---
+  duration_ms: 3.465134
+  type: 'test'
+  ...
+# Subtest: LOD compressed and raw entries; bounds rejection
+ok 22 - LOD compressed and raw entries; bounds rejection
+  ---
+  duration_ms: 45.322365
+  type: 'test'
+  ...
+# Subtest: indexed and BGR PCX conversions
+ok 23 - indexed and BGR PCX conversions
+  ---
+  duration_ms: 0.506715
+  type: 'test'
+  ...
+# Subtest: DEF format 0 with margin and alpha
+ok 24 - DEF format 0 with margin and alpha
+  ---
+  duration_ms: 0.825356
+  type: 'test'
+  ...
+# Subtest: DEF format 1 with margin and alpha
+ok 25 - DEF format 1 with margin and alpha
+  ---
+  duration_ms: 0.217983
+  type: 'test'
+  ...
+# Subtest: DEF format 2 with margin and alpha
+ok 26 - DEF format 2 with margin and alpha
+  ---
+  duration_ms: 0.283224
+  type: 'test'
+  ...
+# Subtest: DEF format 3 with margin and alpha
+ok 27 - DEF format 3 with margin and alpha
+  ---
+  duration_ms: 0.130536
+  type: 'test'
+  ...
+# Subtest: PNG signature and dimensions
+ok 28 - PNG signature and dimensions
+  ---
+  duration_ms: 5.322906
+  type: 'test'
+  ...
+1..28
+# tests 28
+# suites 0
+# pass 28
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2682.43287

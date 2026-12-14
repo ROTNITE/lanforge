@@ -1,0 +1,11 @@
+PASS Two platform profiles receive real host presence
+PASS Library search
+PASS Create, join, ready
+PASS Room chat across browser clients
+RIFT client {'lan': True, 'context': 'ROTNITE', 'body': 'RIFT.\nBLACKOUT / 2.0.1\nБОЕВОЙ РЕЖИМ\nCANVAS 3D\nFPS\nТЕКУЩАЯ ВОЛНА\n01\n14\nОСТАЛОСЬ\nОЧКИ\n000000\nУстранено 0\n00:00\nSURVIVAL / VETERAN\nCR 0\nSTA 100\nTACTICAL RADAR\nЖИЗНЬ\n150 / 150\nЩИТ\n65 / 65\nСИСТЕМЫ В НОРМЕ\nАВТОМАТИЧЕСКАЯ ВИНТОВКА\nREVENANT\n42\n/ 42'}
+RIFT client {'lan': True, 'context': 'Guest', 'body': 'RIFT.\nBLACKOUT / 2.0.1\nБОЕВОЙ РЕЖИМ\nCANVAS 3D\nFPS\nТЕКУЩАЯ ВОЛНА\n01\n14\nОСТАЛОСЬ\nОЧКИ\n000000\nУстранено 0\n00:01\nSURVIVAL / VETERAN\nCR 0\nSTA 100\nTACTICAL RADAR\nЖИЗНЬ\n150 / 150\nЩИТ\n65 / 65\nСИСТЕМЫ В НОРМЕ\nАВТОМАТИЧЕСКАЯ ВИНТОВКА\nREVENANT\n42\n/ 42'}
+PASS Two actual RIFT frame adapters enter shared match
+PASS In-game chat overlay
+PASS Minimize and restore running match
+PASS Return to lobby and leave
+PASS CUBIC adapters share race scoreboard

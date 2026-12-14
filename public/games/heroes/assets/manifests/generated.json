@@ -1,0 +1,385 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "file": "assets/generated/angel.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "1b5b35b34183f77f5c05afeb0606276efdcf133d59413a5399f765d560bf1d27"
+    },
+    {
+      "file": "assets/generated/archer.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "996dd4749ed1db862c1f341b6bfd4ce9b755ac22d76a8a9c9e64c2da26adfc45"
+    },
+    {
+      "file": "assets/generated/battle-grass.webp",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "b8bc05d8d5bca8c0c6d10af91e87c4448021ebd2b328fce70e654ce0f60dbb53"
+    },
+    {
+      "file": "assets/generated/battle-sand.webp",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "69b4c8c23c1509a0be63cacfd07a2aa01ce4ca83c1127efe3b574ad1dcfb4c31"
+    },
+    {
+      "file": "assets/generated/battle-snow.webp",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "7a07179711065bcfe20a2162580fc0a46157b2bac315a20708e815b387d56a26"
+    },
+    {
+      "file": "assets/generated/battle-swamp.webp",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "0d43093373d2b7cf07992856281ed0b9a1544731f08bee09658ca6e19fd337e5"
+    },
+    {
+      "file": "assets/generated/bonedragon.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "72f38a4e88ae0d3495c77044b4693a85659af64aa2989e36532032a45a5ac963"
+    },
+    {
+      "file": "assets/generated/castlehouse.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "8225f2c40b09ac60093d51cd9c1263ba79a4fbb7622cf96e7fa7432190323b0c"
+    },
+    {
+      "file": "assets/generated/castletown.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "c3a83eb817fa712c3c4d8d968870a7f47c0adf753c8bd4d23572f4bc061f0c64"
+    },
+    {
+      "file": "assets/generated/centaur.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "28eaff4945cfb64731bd05dae2f23acb97e49d6f383b26f55203de82979c8f91"
+    },
+    {
+      "file": "assets/generated/chest.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "3d595f9d888ca91aba1a33d5da915068465a7a9a2af8eb021753513ae195705d"
+    },
+    {
+      "file": "assets/generated/crystal.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "7b8ad1c3758c05cf5568f6aba90cbdb751af0154190b4f5f465a2fffd461e94a"
+    },
+    {
+      "file": "assets/generated/darkhorse.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "11342c74778248fe2b1df91de5fd237e0e7798aabfcfa6845ab9b042ecfaf755"
+    },
+    {
+      "file": "assets/generated/dragon.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "a51fad393a546244ea429f1b9ce4766c1d437303eaf8e40315dda39c558a109c"
+    },
+    {
+      "file": "assets/generated/dwarf.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "137ddc2e6317ebe364fca5a249dde34907b8a147d878bde6141277c895aece22"
+    },
+    {
+      "file": "assets/generated/elf.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "4d2983cb7f688c1e1bd74e4ec1881c5ada38019b3bec740799886e79ba88122c"
+    },
+    {
+      "file": "assets/generated/gems.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "6911325e24daa1e8ff1a714d7480b9c44adb424899dc6a95c8312568bc35f6e3"
+    },
+    {
+      "file": "assets/generated/ghost.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "a5ad41bb95e5ad5bfc8654d5861dd30faa190ceba576721a67625d0c07600cb9"
+    },
+    {
+      "file": "assets/generated/gold.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "43c4995f2bd49a2e886797f5dbda8c7fbc28c9c0afd885099286765e25218b9a"
+    },
+    {
+      "file": "assets/generated/grass0.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "766b078de7e5f7e1e73863631129b1685b684c8bc952731483bf8d94cce5868d"
+    },
+    {
+      "file": "assets/generated/grass1.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "f0f0936eee60d9d3cb7897f83f397142c8f5f7eaf2dd0d609682d36326b3e4ae"
+    },
+    {
+      "file": "assets/generated/grass2.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "b224ceee25ee4406602bcb18e95134178039b1b6d6bfdfee349ad2fe40a0267a"
+    },
+    {
+      "file": "assets/generated/grass3.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "39d9efb4691d14ee9f2f1361c66cc823857e650853830d86aad7228bbb8fbcde"
+    },
+    {
+      "file": "assets/generated/griffin.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "96e527a82ca6febab4b8b0f7bf0270b6bbc20c2adbf3b59accf3a214787dac33"
+    },
+    {
+      "file": "assets/generated/horse.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "ffc891b5f0ed8930172516fc7f1e3049c79878694fff168b2995bc7e1cda3941"
+    },
+    {
+      "file": "assets/generated/knight.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "c7f7729490bcdddec837978a96da4d34381a5aa511cbc00761e7e75d8ade42d1"
+    },
+    {
+      "file": "assets/generated/leather.webp",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "5bb3c7c5120eb34ea275a6a89ddf05ecfcc041cd772448feb462a0cf53d75c20"
+    },
+    {
+      "file": "assets/generated/lich.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "b38163b289f16fbd0a8218836dbd0ceeaa7222f952f4933be9c76a758f75b80e"
+    },
+    {
+      "file": "assets/generated/mage.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "f6076b8d3eeb10f8ccce128d9e4f12e510cabd34ea7c88fd11203306526a7f19"
+    },
+    {
+      "file": "assets/generated/menu.webp",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "89a28338eca44c613913da8a9d43a6da0082b8d207ba77844c02ccfa7e2a187d"
+    },
+    {
+      "file": "assets/generated/mercury.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "89acfeb0e5f97712373a984a554cb48eccafae1a21b32d958e1d2c10b42609bc"
+    },
+    {
+      "file": "assets/generated/mill.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "39661dc52ff36b402c9eeba24242d8bce6d462aebd1c2d33cdf65479abfddcfc"
+    },
+    {
+      "file": "assets/generated/mine.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "6720705e60e664e0bb8c29caf5e9292f23c7480d21f059d2236e1790d1d4483b"
+    },
+    {
+      "file": "assets/generated/necropolishouse.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "84f278750b5d2c3cb6710643d9b5722a93a34cbc284c5094098a963e9dd05c2a"
+    },
+    {
+      "file": "assets/generated/necropolistown.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "786082149d05b496e782605ba01e4cca4fb2eed11cca10d5bb055a83cb97bb52"
+    },
+    {
+      "file": "assets/generated/ore.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "183394f809fddfe30d7c04a4c00b2bf632ac5bd3cf6de668b593f51fb45d2ebf"
+    },
+    {
+      "file": "assets/generated/pegasus.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "9a158446cc2543cf7e79047a92c5e1f298a4836945baa96e3c3b98ffbb0ea920"
+    },
+    {
+      "file": "assets/generated/ramparthouse.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "d100859ba5dce36634e3404b6f0bf5825853be2daf0e00ff9985edfab3c2c3a6"
+    },
+    {
+      "file": "assets/generated/ramparttown.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "df74bc617860baa348c9095a63e3483391eb5da614ffcef1bb4f7975114ea976"
+    },
+    {
+      "file": "assets/generated/road0.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "c7fbb5bbdca68eeb73dbedf85f2a12993f3d92c0f99636bf37ab63b430157be4"
+    },
+    {
+      "file": "assets/generated/road1.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "62cced79feeb4cab94ffef397de21d85ab7bb9d6a8ed0397a2570df9d1d7c28e"
+    },
+    {
+      "file": "assets/generated/road2.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "73d4895f8ac9f3d454ba18b2eb6aac682ddf7d3ca37424a6fbeab2091036d881"
+    },
+    {
+      "file": "assets/generated/road3.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "291a14474a761555888067c589c37a57eaab9a4552acfefa7d1bdb925f47e765"
+    },
+    {
+      "file": "assets/generated/rock.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "236a7afd7fe470f00618f181776c2b6614704ae502f02343433b4a23162a761c"
+    },
+    {
+      "file": "assets/generated/sand0.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "09d10a0588076a6d3b231f1e446e3d39d32232ce4dc779faf687cf0e50ef1089"
+    },
+    {
+      "file": "assets/generated/sand1.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "9b5e647e1a981aa13f9143a43bbc590d535d8d3110d9e3e7c2eafff0c1ce3f93"
+    },
+    {
+      "file": "assets/generated/sand2.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "05299469a2bd2279e9f66e1351aee6a990507881fcaa766c3bf755782037024a"
+    },
+    {
+      "file": "assets/generated/sand3.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "faa7d53f0f07f4d755607cb1c00c075e385bd0b811c14918212e0adc1a99f4af"
+    },
+    {
+      "file": "assets/generated/skeleton.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "1440c10da50b06b36ebea8c343ecc41fede41cf93679cb75332a0ec0371c90cc"
+    },
+    {
+      "file": "assets/generated/snow0.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "fb2625080fa36c32ac56b47794fc316d6226bb9ac4034cb43890ec74bdb0ee6e"
+    },
+    {
+      "file": "assets/generated/snow1.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "042596a4e7fdb43572df6f1dd39d8ac634e3751544c0da3dbb03d07fe181178a"
+    },
+    {
+      "file": "assets/generated/snow2.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "91c6aa77cad17fce98b9a4f887330c168dfab7ad76cb34e5c7df563e5fbd6c41"
+    },
+    {
+      "file": "assets/generated/snow3.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "385831606e55afc0f0f9c118879644466596769e9deee2231069cf80097db846"
+    },
+    {
+      "file": "assets/generated/spear.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "2e840cde148c05c82fdcb8d857bace48c17f604143354dbbdee16af0200b7993"
+    },
+    {
+      "file": "assets/generated/sulfur.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "cd742d5a308a1c5781260c05bdd36eac043aca75d0b6dac653a57d0f63c32612"
+    },
+    {
+      "file": "assets/generated/swamp0.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "5ffc17a1e13563340496ee5faa694578702ca4180e5daff01e56f038e71cb060"
+    },
+    {
+      "file": "assets/generated/swamp1.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "b526a78db81fb5928df240f79ec77eeb445dea86da94fabe7a5c969828d49bbc"
+    },
+    {
+      "file": "assets/generated/swamp2.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "41647e1b46ecf7991b563000f1c89d1e1d51fcfd1e2ee3de54700cdd3b3c70b6"
+    },
+    {
+      "file": "assets/generated/swamp3.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "77188877cd56630a29e97daa19872088f609c4e5dd15cbe49892ddc4766640b7"
+    },
+    {
+      "file": "assets/generated/town-castle.webp",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "3b58c9837d1d8f7881cc36f4432889569704265a95c54f7dbfad9c14c8049403"
+    },
+    {
+      "file": "assets/generated/town-necropolis.webp",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "f806b56756d3de0b8e3e0e7738434c09c496acc2571df9be5705a9c7639d5c74"
+    },
+    {
+      "file": "assets/generated/town-rampart.webp",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "ce39cb5b92c686bdfa54ea971c9cd11ada1d68a61ca2bda135b840c60191f33b"
+    },
+    {
+      "file": "assets/generated/tree.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "b3090c5b900ffd166d6e486031354db5f19e13226db2e2e2c384812efbd18c24"
+    },
+    {
+      "file": "assets/generated/tree0.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "285be78eab36f912b5c1fffa1326f6624e65aee3e0ce472a6c2b28dd898a54ac"
+    },
+    {
+      "file": "assets/generated/tree1.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "eeac1fd3cdc03eb655898c4b01dbf5d889c1fdc711fec41bea6088c3b3d38b05"
+    },
+    {
+      "file": "assets/generated/tree2.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "ea4d1dccc0d560b4381425087c770022fd9d20a3db801acb5a7efa0f41f04c59"
+    },
+    {
+      "file": "assets/generated/tree3.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "362f425fa249c17b5eabee73e92493c1ae81bc7f5f9c308dffad141f42ef6ef9"
+    },
+    {
+      "file": "assets/generated/unicorn.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "b4ae11189aead3cd193a782e86c5daa8712df6dc2ad7354731cce665680f7cc2"
+    },
+    {
+      "file": "assets/generated/vampire.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "99c2b95bb980c121128477ab01a9e3b9d96adcb627632440379aa2ea442350f4"
+    },
+    {
+      "file": "assets/generated/water0.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "f491f2db835a5fcd0a128ee4a8c2c2613c4cd29a60c56c61a33718863fcbbfbf"
+    },
+    {
+      "file": "assets/generated/water1.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "7de65f7340709e5c0f5b1f9802ba4bcb1325dba8dd7d786ebfdce96598a6ec2f"
+    },
+    {
+      "file": "assets/generated/water2.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "f4826a8ce5263f5afa477db2e8419ad17c0359f87207c5c36b6542f296afdd68"
+    },
+    {
+      "file": "assets/generated/water3.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "ae8cf8d409853a79b109d6a58cc97a4ef85b61088ead7f99d78a16d099a8cc9a"
+    },
+    {
+      "file": "assets/generated/well.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "431930c3d67a97fcdaadc2e438302b619b3819eaec3a274e8f9daa82bdbbbfa5"
+    },
+    {
+      "file": "assets/generated/wood.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "2baf555cecffd61a03bc5fe2465d75dda6aa7389e23023bb2bdd060e2ff967fb"
+    },
+    {
+      "file": "assets/generated/zombie.png",
+      "source": "tools/art.py — original procedural fallback",
+      "sha256": "5be2cd822cfdf26e1c1989e102acec7ac4843d21bcc130260240e8e5138041a8"
+    }
+  ]
+}
