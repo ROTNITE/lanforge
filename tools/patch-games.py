@@ -56,23 +56,3 @@ if(lan){const board=document.createElement('div');board.id='lan-race-board';boar
 '''
 a=replace(a,'// Read-only diagnostics',adapter+'\n// Read-only diagnostics')
 (P/'cubic.html').write_text(make('cubic-lab',[('CSS','style.css'),('ENGINE','engine.js'),('APP','app.js')],a))
-# Event Horizon: host owns timeline, viewers see matching position with own camera and audio.
-h=(S/'horizon-original.html').read_text();h=inject_bridge(h)
-h=replace(h,"function begin(){if(!ready)return;navigate('journey');", "function begin(){if(!ready)return;if(window.LAN?.active&&!LAN.leader){toast('Путешествие запускает лидер комнаты');return}navigate('journey');")
-# only sync when real change or periodic pulse; suppress controls for non-host in journey
-h=replace(h,"function togglePause(){if(mode", "function togglePause(){if(window.LAN?.active&&!LAN.leader)return;if(mode")
-h=replace(h,"function seek(t){clock.seek(t);", "function seek(t){if(window.LAN?.active&&!LAN.leader&&!window.__lanClockApply)return;clock.seek(t);")
-# Keep last authoritative timestamp; set internal clock without rerender on each sample.
-h=replace(h,"\ninit();\n", '''
-if(window.LAN?.active){let previous=null,remote=null,wasJourney=false;const apply=()=>{if(!ready||!remote||LAN.leader)return;let t=Math.max(0,Math.min(90,remote.time+(remote.playing?(LAN.now()-remote.stamp)/1000:0)));if(mode!=='journey')navigate('journey',{start:false});window.__lanClockApply=true;if(Math.abs(clock.t-t)>.28||clock.playing!==remote.playing){seek(t);remote.playing&&t<90?clock.resume():clock.pause();}window.__lanClockApply=false;};LAN.on('state',s=>{remote=s;apply();});LAN.ready(()=>{if(!LAN.leader)document.body.classList.add('lan-viewer');});let pending=false;setInterval(()=>{if(!ready)return;if(LAN.leader){let playing=mode==='journey'&&clock.playing,time=mode==='journey'?clock.t:0;let k=String(playing)+'/'+Math.round(time*2);if(k!==previous&&!pending){previous=k;pending=true;LAN.send('clock',{time,playing}).catch(()=>{}).finally(()=>pending=false);}}else apply();},250);const st=document.createElement('style');st.textContent='.lan-viewer #seek,.lan-viewer #playPause,.lan-viewer #begin{pointer-events:none;opacity:.55}';document.head.append(st);}
-init();
-''')
-(P/'horizon.html').write_text(h)
-# Codex Glass: synchronize shared effort and studio material. Local page & simulated agent remain personal.
-h=(S/'codex-original.html').read_text();h=inject_bridge(h)
-h=replace(h,"function setEffort(n){level=", "function setEffort(n){if(window.LAN?.active&&!window.__lanMaterialApplying){if(!LAN.leader){notify('Настройка у ведущего');return}LAN.send('effort',{value:n}).catch(()=>{});}level=")
-h=replace(h,"function saveMaterial(patch){material=", "function saveMaterial(patch){if(window.LAN?.active&&!window.__lanMaterialApplying){if(!LAN.leader){notify('Материал меняет ведущий');return}LAN.send('material',patch).catch(()=>{});}material=")
-h=replace(h,'chrome();render();\n','''chrome();render();
-if(window.LAN?.active){LAN.on('state',s=>{window.__lanMaterialApplying=true;try{if(Number.isFinite(s.effort))setEffort(s.effort);if(s.material)saveMaterial(s.material);}finally{window.__lanMaterialApplying=false;}});LAN.ready(()=>{notify(LAN.leader?'LAN · вы ведущий студии':'LAN · совместная студия');});}
-''')
-(P/'codex.html').write_text(h)

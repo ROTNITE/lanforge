@@ -11,7 +11,7 @@ export function legalTactics(b){
   for(const p of reachable(b,u).values())if(p.cost)out.push({kind:'move',x:p.x,y:p.y});
   if(h&&!b.cast[u.side])for(const spell of h.spells){const s=SPELLS[spell];if(!s||h.mana<s.cost)continue;for(const v of b.units){
     if(!alive(v)&&s.kind!=='heal')continue;
-    if(['buff','heal'].includes(s.kind)&&v.side!==u.side||['damage','debuff'].includes(s.kind)&&v.side===u.side)continue;
+    if(['buff','heal','cure'].includes(s.kind)&&v.side!==u.side||['damage','debuff'].includes(s.kind)&&v.side===u.side)continue;
     if(s.kind==='heal'&&(v.hp===v.initial||abilities(v).includes('undead')!==(spell==='animate')))continue;
     if(s.kind==='dispel'&&!Object.keys(v.effects).length)continue;
     if(s.kind!=='dispel'&&abilities(v).includes('immune'))continue;

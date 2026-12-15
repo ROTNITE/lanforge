@@ -29,9 +29,7 @@ if (window.LAN?.active) {
 - RIFT: `input` (seq, mx, mz, aimX, aimZ, pitch, firstPerson, sprint, fire, dash, pulse, melee, reload, grenade, deploy, weapon), `choose`, `buy`. Ответы: `state` со снимком общего боя, waiting, событиями. Движок принимает ввод, а не произвольное состояние. Задержка вводов ограничивается 350 мс, устаревшие sequence игнорируются.
 - STRATAWILD: `position`, `tile` (old/value, x/y, action, tool/tier), `attack`, `pickup`, `drop`, `door`, `sleep`, `chest-open`, `chest-update`, `chest-close`, `resync`. Ответы: `init` (карта 768×128 в base64, ревизия), `state`, `tile`, `door`, `hit`, `damage`. Инвентарь и движение доверенные клиентские; перед публикацией в интернете их необходимо перенести на сервер.
 - CUBIC: `move`, `assist`. Сервер хранит куб каждого игрока, общую последовательность перемешивания, время старта и финальное время. `state` — sequence, start, rows, при входе history своего куба.
-- Heroes: `command` содержит исходную команду и `revision`. Хост проверяет текущего игрока, ревизию, оригинальные правила и инварианты. `state` — исходное состояние, seat, actor. Нейтральная боевая сторона использует исходный AI.
-- Horizon: `clock` (time, playing), только лидер; `state` (time, playing, stamp). Локальное направление взгляда и звук не синхронизируются.
-- Codex: `effort`, `material` (ior, light, rough, zoom, spin, tint), только лидер; `state` — общий материал и уровень.
+- Heroes: `command` содержит исходную команду и `revision`. Хост проверяет текущего игрока, ревизию, оригинальные правила и инварианты. `state` — исходное состояние, seat, actor. Нейтральная боевая сторона использует AI. С версии 0.3.0 параметры create включают `template`, `victory`, `faction`, `size`, `difficulty`, `seed`; действие `heroes-faction` меняет только собственную фракцию до старта. Изменение гостем сбрасывает готовность. `adventure-spell`, `visit`, `dig`, `recruit-all` проходят тот же авторитетный обработчик команд.
 
 ## Сетевой транспорт
 
