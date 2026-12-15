@@ -18,7 +18,7 @@ with tempfile.TemporaryDirectory() as d:
  dst=Path(d)/'heroes';shutil.copytree(PUB/'games/heroes',dst)
  subprocess.run(['node','tools/portable.mjs'],cwd=dst,check=True,capture_output=True)
  heroes=(dst/'play.html').read_text()
-gamehtml={id:((PUB/'games'/f'{id}.html').read_text()) for id in ['rift','strata','cubic','horizon','codex']};gamehtml['heroes']=heroes
+gamehtml={id:((PUB/'games'/f'{id}.html').read_text()) for id in ['rift','strata','cubic']};gamehtml['heroes']=heroes
 # embed assets in platform screenshot, not in runtime app
 ART={p.name:'data:image/jpeg;base64,'+base64.b64encode(p.read_bytes()).decode() for p in (PUB/'art').glob('*.jpg')}
 ART['mark.svg']='data:image/svg+xml;base64,'+base64.b64encode((PUB/'mark.svg').read_bytes()).decode()
@@ -101,8 +101,6 @@ if __name__=='__main__':
     start_game('heroes');a.frames[1].wait_for_function('window.__CR?.screen()==="map"',timeout=15000);b.frames[1].wait_for_function('window.__CR?.screen()==="lan-wait"',timeout=15000);a.screenshot(path=str(ROOT/'qa/heroes-lan-desktop.png'));a.frames[1].locator('[data-action=end]').first.click();b.frames[1].wait_for_function('window.__CR?.screen()==="map"',timeout=15000);a.frames[1].wait_for_function('window.__CR?.screen()==="lan-wait"');ok('Heroes actual UI hands turn to other client');end_room()
    if '--first' not in sys.argv:
     print('Starting STRATAWILD',flush=True);start_game('strata');a.frames[1].wait_for_function('!document.getElementById("hud").classList.contains("hidden")');b.frames[1].wait_for_function('!document.getElementById("hud").classList.contains("hidden")');a.screenshot(path=str(ROOT/'qa/strata-lan-desktop.png'));ok('STRATAWILD adapters load shared world');end_room()
-    print('Starting CODEX',flush=True);start_game('codex');ok('Codex Glass adapters enter studio');end_room()
-    print('Starting HORIZON',flush=True);start_game('horizon');ok('Event Horizon adapters enter synchronized scene');end_room()
    mobile=client('Phone',{'width':390,'height':844});mobile.wait_for_timeout(300);assert mobile.evaluate('document.documentElement.scrollWidth<=innerWidth');mobile.screenshot(path=str(ROOT/'qa/library-mobile.png'));ok('390x844 library layout without horizontal overflow');mobile.locator('[data-nav=rooms]').first.click();mobile.screenshot(path=str(ROOT/'qa/rooms-mobile.png'));ok('Mobile room layout');
    print('UI CHECKS:',len(checks),'PAGE ERRORS:',errors,flush=True);assert not errors,errors
    for ctx in contexts:ctx.close()

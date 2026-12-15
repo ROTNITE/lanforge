@@ -1,2 +1,0 @@
-LANFORGE 0.1.1 - RIFT LAN smoothness
-Stop the old host (Ctrl+C). Extract ALL files from this archive into the existing lanforge folder (the folder containing server.js). Confirm replacement. Do not delete data/; this update does not include that directory. Restart Start-LANFORGE.cmd or npm run dev. Refresh browser Ctrl+F5. Create a new LAN room.

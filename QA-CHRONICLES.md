@@ -1,0 +1,11 @@
+# QA — LANFORGE 0.3.0 / Chronicles
+
+Verified on Linux, Node 22.16.0 and headless Chromium. Tests run on actual local files. No claim of physical Windows, phone GPU or real two-PC networking validation.
+
+- Heroes `npm test`: 37 passing, 0 failing (28 baseline including revised roster expectation, 9 Chronicles tests). Includes 144 generated maps (4 sizes × 4 templates × 9 faction/seed cases), walkable connectivity, access to towns, unique positions, starter mines, 4 obelisks and Grail site, determinism, weekly/once rewards, Grail & wealth victory, quick recruit, guild/Wisdom, new artifact, save roundtrip, ability/AI smoke, adventure magic. First map matrix found a narrow corridor issue; widening road corridors resolved it on the repeated matrix.
+- `npm run build` in Heroes: successful, `play.html` regenerated. Actual 0.2.0 save snapshot decoded in 0.3.0 and accepted `end` command.
+- Root `npm test`: 25 passing, 0 failing; actual localhost HTTP/SSE, old game/transport checks, 4 built-in routes, removed demos return errors, independent LAN faction selection, seed/template/victory validation, rejected out-of-turn command and correct turn transfer. Two retired demo tests removed, one new network test added.
+- New Chromium UI script `tests/chronicles-browser.py`: 5 reported scenarios passed: scenario/factions/preview, map magic, Tower town/quick recruit, campaign/lore, mobile setup/map; no pageerror. Existing Heroes E2E: full progression through menu, map, construction, recruit, spell, battle victory, AI day, save reload, Hot Seat and eight viewport sizes; no pageerror. Browser set_content uses actual standalone app. QA relay (`tests/operations-relay.py`) passed desktop/mobile library and two-client faction-selected LAN turn handoff using real host HTTP/SSE via test-only browser relay.
+- Local historical RIFT and CUBIC source suites re-run separately: 39/39 RIFT and 15/15 CUBIC passed. Overall Node tests: 116/116. Logs included in qa/chronicles.
+
+Limitations: sampled maps, not proof for every seed; selected combat/AI branches, not exhaustive balance; full campaigns and long multiplayer not run. No physical iOS/Android, hardware GPU or Windows network testing. Standalone save compatibility sampled, not full migration of every prior save/replay. No remote commit/push performed.

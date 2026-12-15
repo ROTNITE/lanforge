@@ -1,6 +1,6 @@
 'use strict';
 // Genre-specific presentation for the built-in games; no changes to imported HTML.
-const paths=Object.freeze({'index.html':'launcher','games/rift.html':'rift','games/cubic.html':'cubic','games/strata.html':'strata','games/heroes/index.html':'heroes','games/heroes/play.html':'heroes','games/horizon.html':'horizon','games/codex.html':'codex'});
+const paths=Object.freeze({'index.html':'launcher','games/rift.html':'rift','games/cubic.html':'cubic','games/strata.html':'strata','games/heroes/index.html':'heroes','games/heroes/play.html':'heroes'});
 function installOperations(E){
  const routes=Object.freeze({standard:{name:'Patrol',desc:'Обычная волна',icon:'shield',reward:0},salvage:{name:'Salvage',desc:'Собрать 3 контейнера (+35 CR каждый) до конца волны',icon:'ammo',reward:90},rush:{name:'Breach',desc:'Три дополнительных бойца. Зачистить сектор до истечения времени',icon:'bolt',reward:130},siege:{name:'Hazard',desc:'Две зоны перегрузки. Уложиться в лимит урона',icon:'pulse',reward:150},uplink:{name:'Uplink',desc:'Удерживать маяк 10 секунд во время боя',icon:'crosshair',reward:110}});
  const proto=E.Arena.prototype;if(proto.operationEdition)return routes;Object.defineProperty(proto,'operationEdition',{value:true});
